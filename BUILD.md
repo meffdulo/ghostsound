@@ -15,7 +15,7 @@ python3 -m unittest discover -s Broker -v
 
 ## GitHub Actions и IPA
 
-Workflow **GhostSound iOS** запускается на push, pull request и вручную из Actions. Runner macos-15 запускает переносимые тесты, компилирует SwiftUI-приложение и проходит unit/UI-тесты на установленном iPhone Simulator. После успешных тестов Xcode архивирует Release для generic/platform=iOS с CODE_SIGNING_ALLOWED=NO. Workflow упаковывает GhostSound.app в Payload и загружает артефакты **GhostSound-unsigned** и **GhostSound-test-results**. Статус и журнал относятся к конкретному SHA в Actions.
+Workflow **GhostSound iOS** запускается на push, pull request и вручную из Actions. Runner macos-15-intel с Xcode 16.4 запускает переносимые тесты, компилирует SwiftUI-приложение и проходит unit/UI-тесты на установленном iPhone Simulator. После успешных тестов Xcode архивирует Release для generic/platform=iOS с CODE_SIGNING_ALLOWED=NO. Workflow упаковывает GhostSound.app в Payload и загружает артефакты **GhostSound-unsigned**, **GhostSound-test-results** и **GhostSound-screenshots**. Статус и журнал относятся к конкретному SHA в Actions.
 
 Скачайте архив артефакта GhostSound-unsigned и распакуйте внешний ZIP. В AltStore Classic или SideStore откройте My Apps, нажмите **+** и выберите `GhostSound-unsigned.ipa`. Менеджер подписывает приложение вашим Apple ID и устанавливает его. Для бесплатной команды Apple обычно требуется обновление подписи каждые семь дней. Сохраните тот же аккаунт и идентификатор при установке обновлений для сохранения библиотеки. Удаление приложения удаляет импортированные копии аудио.
 
