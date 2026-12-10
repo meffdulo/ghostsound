@@ -1,0 +1,747 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		BF78CF3F694CEF02410C1535 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Config/App.xcconfig;
+			sourceTree = SOURCE_ROOT;
+		};
+		6AE27F664CD0832AD1AAA396 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Config/Info.plist;
+			sourceTree = SOURCE_ROOT;
+		};
+		CACD1C6AD82DD009C48DC9AE = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Config/Local.example.xcconfig;
+			sourceTree = SOURCE_ROOT;
+		};
+		79B4CA8D1B9DE26599B7E261 = {
+			isa = PBXGroup;
+			children = (
+				BF78CF3F694CEF02410C1535,
+				6AE27F664CD0832AD1AAA396,
+				CACD1C6AD82DD009C48DC9AE,
+			);
+			name = Config;
+			sourceTree = "<group>";
+		};
+		5DD24C5EE39D35DD3AF02889 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = GhostSound.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		2D42A1B20CA50A38E2926960 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/App/GhostSoundApp.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		1923AD6F463F68485E6FCC1D = {
+			isa = PBXBuildFile;
+			fileRef = 2D42A1B20CA50A38E2926960;
+		};
+		180E837C34C4AA8A62D7D062 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/App/LibraryModel.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		AD6A2A40972B2E203832BFDC = {
+			isa = PBXBuildFile;
+			fileRef = 180E837C34C4AA8A62D7D062;
+		};
+		C7EACB373AC9117E4AC0A820 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Audio/Equalizer.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		7E1282D435B0DC91780EC2BE = {
+			isa = PBXBuildFile;
+			fileRef = C7EACB373AC9117E4AC0A820;
+		};
+		929AB9C2A8CA9AB94004B7F7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Audio/Transport.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		36F180F7B03D1EE82AAA0DF9 = {
+			isa = PBXBuildFile;
+			fileRef = 929AB9C2A8CA9AB94004B7F7;
+		};
+		0636C6EAF194539D07E865A7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Authentication/Session.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		8E469CC4602D79CB8C24EC53 = {
+			isa = PBXBuildFile;
+			fileRef = 0636C6EAF194539D07E865A7;
+		};
+		0B87A96FF53253F486885D64 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Design/Terminal.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		07E6AB27AC345D7B98506FB8 = {
+			isa = PBXBuildFile;
+			fileRef = 0B87A96FF53253F486885D64;
+		};
+		4103E79B098645F521E02F72 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Models/Catalog.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		BEA572C68BC6F23760CC9C43 = {
+			isa = PBXBuildFile;
+			fileRef = 4103E79B098645F521E02F72;
+		};
+		A44F1DED5BE7542C0A7329DF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Models/EQCurve.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		1BD1F5F2AA9C42CEBB7ECBDE = {
+			isa = PBXBuildFile;
+			fileRef = A44F1DED5BE7542C0A7329DF;
+		};
+		6A7E7800E3FEA97848F632CF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Models/Luminance.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		9EA5F5542CBD89648EF049C4 = {
+			isa = PBXBuildFile;
+			fileRef = 6A7E7800E3FEA97848F632CF;
+		};
+		6B0BE762F66F9D106F65F658 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Models/Page.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		63358225BB00276916A7F73D = {
+			isa = PBXBuildFile;
+			fileRef = 6B0BE762F66F9D106F65F658;
+		};
+		35E59B0DB003EDDA1584DC8F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Providers/LocalMusic.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		40A81B895A12D922E54A18FF = {
+			isa = PBXBuildFile;
+			fileRef = 35E59B0DB003EDDA1584DC8F;
+		};
+		C6C36CB9D1CFD9F01AED695E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Providers/SoundCloud.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		9C4E442A2D19DD516400AB18 = {
+			isa = PBXBuildFile;
+			fileRef = C6C36CB9D1CFD9F01AED695E;
+		};
+		C5BCE5021FD5C5A7D742F7A8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Views/HomeView.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		43F306143B8A30BBB363C62C = {
+			isa = PBXBuildFile;
+			fileRef = C5BCE5021FD5C5A7D742F7A8;
+		};
+		A97B7BA1D5D79FFA50558A64 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Views/LibraryView.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		B646E81519F242D5651AF2A7 = {
+			isa = PBXBuildFile;
+			fileRef = A97B7BA1D5D79FFA50558A64;
+		};
+		85EAC5861A60BEDEF7DC4668 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Views/PlayerView.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		3C7BD39979B172BF7C674F57 = {
+			isa = PBXBuildFile;
+			fileRef = 85EAC5861A60BEDEF7DC4668;
+		};
+		80C541EFEA54EBD163B70CCE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Views/ProfileView.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		C4F6AF27738A494374C8B2E9 = {
+			isa = PBXBuildFile;
+			fileRef = 80C541EFEA54EBD163B70CCE;
+		};
+		8F54132198FC7E24A0BB57AD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSound/Views/SearchView.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		3770A1DACF55BD287864BDA8 = {
+			isa = PBXBuildFile;
+			fileRef = 8F54132198FC7E24A0BB57AD;
+		};
+		DE544F06B42122160A0934FC = {
+			isa = PBXFileReference;
+			lastKnownFileType = image.png;
+			path = GhostSound/Resources/SoundCloud.png;
+			sourceTree = SOURCE_ROOT;
+		};
+		B808A55013948FF73181CC91 = {
+			isa = PBXBuildFile;
+			fileRef = DE544F06B42122160A0934FC;
+		};
+		F22B1A4B10A1801207F300B5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = audio.m4a;
+			path = GhostSound/Resources/phase.m4a;
+			sourceTree = SOURCE_ROOT;
+		};
+		147509490CD887D851851B04 = {
+			isa = PBXBuildFile;
+			fileRef = F22B1A4B10A1801207F300B5;
+		};
+		9DEA3BDAA4C87FFA5D378C8D = {
+			isa = PBXFileReference;
+			lastKnownFileType = audio.m4a;
+			path = GhostSound/Resources/relay.m4a;
+			sourceTree = SOURCE_ROOT;
+		};
+		8196885233AD09C65DD4094D = {
+			isa = PBXBuildFile;
+			fileRef = 9DEA3BDAA4C87FFA5D378C8D;
+		};
+		0E057462208BFFD427E3C0CC = {
+			isa = PBXFileReference;
+			lastKnownFileType = audio.m4a;
+			path = GhostSound/Resources/transit.m4a;
+			sourceTree = SOURCE_ROOT;
+		};
+		687DDE728210D6A0448A684C = {
+			isa = PBXBuildFile;
+			fileRef = 0E057462208BFFD427E3C0CC;
+		};
+		5CD292FCD02264CB5A4B54E2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = GhostSound/Assets.xcassets;
+			sourceTree = SOURCE_ROOT;
+		};
+		A79A2686CBF01E64EAFB06EA = {
+			isa = PBXBuildFile;
+			fileRef = 5CD292FCD02264CB5A4B54E2;
+		};
+		5608D5727284914565D6AF38 = {
+			isa = PBXGroup;
+			children = (
+				2D42A1B20CA50A38E2926960,
+				180E837C34C4AA8A62D7D062,
+				C7EACB373AC9117E4AC0A820,
+				929AB9C2A8CA9AB94004B7F7,
+				0636C6EAF194539D07E865A7,
+				0B87A96FF53253F486885D64,
+				4103E79B098645F521E02F72,
+				A44F1DED5BE7542C0A7329DF,
+				6A7E7800E3FEA97848F632CF,
+				6B0BE762F66F9D106F65F658,
+				35E59B0DB003EDDA1584DC8F,
+				C6C36CB9D1CFD9F01AED695E,
+				C5BCE5021FD5C5A7D742F7A8,
+				A97B7BA1D5D79FFA50558A64,
+				85EAC5861A60BEDEF7DC4668,
+				80C541EFEA54EBD163B70CCE,
+				8F54132198FC7E24A0BB57AD,
+				DE544F06B42122160A0934FC,
+				F22B1A4B10A1801207F300B5,
+				9DEA3BDAA4C87FFA5D378C8D,
+				0E057462208BFFD427E3C0CC,
+				5CD292FCD02264CB5A4B54E2,
+			);
+			name = GhostSound;
+			sourceTree = "<group>";
+		};
+		0B2003A77625BA218D1EF82C = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1923AD6F463F68485E6FCC1D,
+				AD6A2A40972B2E203832BFDC,
+				7E1282D435B0DC91780EC2BE,
+				36F180F7B03D1EE82AAA0DF9,
+				8E469CC4602D79CB8C24EC53,
+				07E6AB27AC345D7B98506FB8,
+				BEA572C68BC6F23760CC9C43,
+				1BD1F5F2AA9C42CEBB7ECBDE,
+				9EA5F5542CBD89648EF049C4,
+				63358225BB00276916A7F73D,
+				40A81B895A12D922E54A18FF,
+				9C4E442A2D19DD516400AB18,
+				43F306143B8A30BBB363C62C,
+				B646E81519F242D5651AF2A7,
+				3C7BD39979B172BF7C674F57,
+				C4F6AF27738A494374C8B2E9,
+				3770A1DACF55BD287864BDA8,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6792B4413E5CECC91F34748 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9365FF94965981A0186FD7CB = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B808A55013948FF73181CC91,
+				147509490CD887D851851B04,
+				8196885233AD09C65DD4094D,
+				687DDE728210D6A0448A684C,
+				A79A2686CBF01E64EAFB06EA,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8E1EEE128487FFE651276E2 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostsound.app;
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				INFOPLIST_FILE = Config/Info.plist;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				GENERATE_INFOPLIST_FILE = NO;
+			};
+			baseConfigurationReference = BF78CF3F694CEF02410C1535;
+		};
+		76D4442A1752881A0FAD1BB7 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostsound.app;
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				INFOPLIST_FILE = Config/Info.plist;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				GENERATE_INFOPLIST_FILE = NO;
+			};
+			baseConfigurationReference = BF78CF3F694CEF02410C1535;
+		};
+		CE2128A3546120CF494D5B07 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8E1EEE128487FFE651276E2,
+				76D4442A1752881A0FAD1BB7,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1EC24935247DEC0268D22D6 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CE2128A3546120CF494D5B07;
+			buildPhases = (
+				0B2003A77625BA218D1EF82C,
+				C6792B4413E5CECC91F34748,
+				9365FF94965981A0186FD7CB,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GhostSound;
+			productName = GhostSound;
+			productReference = 5DD24C5EE39D35DD3AF02889;
+			productType = "com.apple.product-type.application";
+		};
+		AAE816F1C3FAC5E374BDD65C = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = GhostSoundTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		BFD86A25B6696737C1AEE51A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSoundTests/CatalogTests.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		9AFCC40A44D2C46C1B2F71E2 = {
+			isa = PBXBuildFile;
+			fileRef = BFD86A25B6696737C1AEE51A;
+		};
+		2A56A0D944A0A532E179D933 = {
+			isa = PBXGroup;
+			children = (
+				BFD86A25B6696737C1AEE51A,
+			);
+			name = GhostSoundTests;
+			sourceTree = "<group>";
+		};
+		271A81E0A6AF47D9E884A046 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9AFCC40A44D2C46C1B2F71E2,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1AD624006DC244CDF0E12149 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5C3FD5F771DED0FDB0A0699A = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F3259B92783E2FE6DACAA9D = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702;
+			proxyType = 1;
+			remoteGlobalIDString = A1EC24935247DEC0268D22D6;
+			remoteInfo = GhostSound;
+		};
+		51C00D6D5675FB286858F225 = {
+			isa = PBXTargetDependency;
+			target = A1EC24935247DEC0268D22D6;
+			targetProxy = 9F3259B92783E2FE6DACAA9D;
+		};
+		C826AE34C15048E99AEFAFAA = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostsound.app.tests;
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				SKIP_INSTALL = YES;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GhostSound.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GhostSound";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+		};
+		9FB647885DA4B950503FC828 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostsound.app.tests;
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				SKIP_INSTALL = YES;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GhostSound.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GhostSound";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+		};
+		D62E55D1B2557C298C9B6B08 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C826AE34C15048E99AEFAFAA,
+				9FB647885DA4B950503FC828,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FEC6B5C3430BB5411033FE88 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D62E55D1B2557C298C9B6B08;
+			buildPhases = (
+				271A81E0A6AF47D9E884A046,
+				1AD624006DC244CDF0E12149,
+				5C3FD5F771DED0FDB0A0699A,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				51C00D6D5675FB286858F225,
+			);
+			name = GhostSoundTests;
+			productName = GhostSoundTests;
+			productReference = AAE816F1C3FAC5E374BDD65C;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DFE11637C714F45936AF7720 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = GhostSoundUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		D10D8F22ECB4DBB542FC9AC5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GhostSoundUITests/NavigationTests.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		5BB07EA966266FD3026C96F6 = {
+			isa = PBXBuildFile;
+			fileRef = D10D8F22ECB4DBB542FC9AC5;
+		};
+		18B82C4C77409973C991D021 = {
+			isa = PBXGroup;
+			children = (
+				D10D8F22ECB4DBB542FC9AC5,
+			);
+			name = GhostSoundUITests;
+			sourceTree = "<group>";
+		};
+		22FCE2FD8170050E09FD60C5 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BB07EA966266FD3026C96F6,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE7B1EF6910C8C37B2871670 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2039BA1CA937A414D5643683 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E62F6DF79E777DB711AF9E3 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702;
+			proxyType = 1;
+			remoteGlobalIDString = A1EC24935247DEC0268D22D6;
+			remoteInfo = GhostSound;
+		};
+		2F0D5D81E1F593502BF7116F = {
+			isa = PBXTargetDependency;
+			target = A1EC24935247DEC0268D22D6;
+			targetProxy = 6E62F6DF79E777DB711AF9E3;
+		};
+		C5D3E8196880416A94E59C28 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostsound.app.uitests;
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				SKIP_INSTALL = YES;
+				TEST_TARGET_NAME = GhostSound;
+			};
+		};
+		A59A429ACE5B185B161B4918 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostsound.app.uitests;
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				SKIP_INSTALL = YES;
+				TEST_TARGET_NAME = GhostSound;
+			};
+		};
+		2DA230B515D608275D3C8744 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C5D3E8196880416A94E59C28,
+				A59A429ACE5B185B161B4918,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E7615FC0A84F22B4A8055881 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2DA230B515D608275D3C8744;
+			buildPhases = (
+				22FCE2FD8170050E09FD60C5,
+				DE7B1EF6910C8C37B2871670,
+				2039BA1CA937A414D5643683,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2F0D5D81E1F593502BF7116F,
+			);
+			name = GhostSoundUITests;
+			productName = GhostSoundUITests;
+			productReference = DFE11637C714F45936AF7720;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		75C4DA5A019819CC795449BD = {
+			isa = PBXGroup;
+			children = (
+				5DD24C5EE39D35DD3AF02889,
+				AAE816F1C3FAC5E374BDD65C,
+				DFE11637C714F45936AF7720,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		73EBF6644258C120893E685D = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_TESTABILITY = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+		};
+		0B0C687DF8B6B8DC790B519C = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				ENABLE_TESTABILITY = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ONLY_ACTIVE_ARCH = NO;
+			};
+		};
+		76F8DEC3DFE0BDB465198890 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73EBF6644258C120893E685D,
+				0B0C687DF8B6B8DC790B519C,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8957CD2E29543105FB06B807 = {
+			isa = PBXGroup;
+			children = (
+				79B4CA8D1B9DE26599B7E261,
+				5608D5727284914565D6AF38,
+				2A56A0D944A0A532E179D933,
+				18B82C4C77409973C991D021,
+				75C4DA5A019819CC795449BD,
+			);
+			name = "GhostSound workspace";
+			sourceTree = "<group>";
+		};
+		244210E48437B6556980A702 = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A1EC24935247DEC0268D22D6 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					FEC6B5C3430BB5411033FE88 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = A1EC24935247DEC0268D22D6;
+					};
+					E7615FC0A84F22B4A8055881 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = A1EC24935247DEC0268D22D6;
+					};
+				};
+			};
+			buildConfigurationList = 76F8DEC3DFE0BDB465198890;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8957CD2E29543105FB06B807;
+			productRefGroup = 75C4DA5A019819CC795449BD;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1EC24935247DEC0268D22D6,
+				FEC6B5C3430BB5411033FE88,
+				E7615FC0A84F22B4A8055881,
+			);
+		};
+	};
+	rootObject = 244210E48437B6556980A702;
+}

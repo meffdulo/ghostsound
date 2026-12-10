@@ -1,0 +1,3 @@
+SC_CLIENT_ID =
+SC_TOKEN_BROKER =
+#include? "Local.xcconfig"

@@ -1,0 +1,4 @@
+// Register the exact redirect URI ghostsound://oauth/callback.
+// Secret stays on the broker. For an HTTPS URL use https:/$()/host/token
+SC_CLIENT_ID =
+SC_TOKEN_BROKER =
